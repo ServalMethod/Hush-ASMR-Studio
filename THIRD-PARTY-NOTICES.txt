@@ -1,0 +1,10 @@
+Hush includes the following third-party software.
+
+lamejs 1.2.1 (MP3 encoder), LGPL-3.0
+  Source: https://github.com/zhuker/lamejs
+  It is included unmodified, as a separate script block near the top of index.html
+  (the block that begins with the comment "lamejs 1.2.1"). To replace it with your
+  own build, swap out that block.
+
+Electron, MIT License
+  https://github.com/electron/electron

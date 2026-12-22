@@ -1,0 +1,56 @@
+{
+  "name": "hush-asmr-studio",
+  "productName": "Hush",
+  "version": "1.0.0",
+  "description": "Hush: a spatial ASMR sound studio with a built-in tone, binaural and noise generator, 3D placement, and mix recording.",
+  "main": "main.js",
+  "author": "Hush",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win",
+    "dist:portable": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.hush.asmrstudio",
+    "productName": "Hush",
+    "files": [
+      "main.js",
+      "index.html",
+      "build/icon.png",
+      "THIRD-PARTY-NOTICES.txt"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "shortcutName": "Hush"
+    }
+  }
+}
